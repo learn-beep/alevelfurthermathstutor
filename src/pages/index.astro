@@ -11,14 +11,6 @@ const icons = Object.fromEntries([...new Set(topics.map((t) => t.k))].map((k) =>
 <Base title="Edexcel A-level Further Maths: past-paper questions by topic, mark schemes and tutors" description="Every Edexcel AS and A-level Further Maths (9FM0, 8FM0) past-paper question since 2018, by topic, with mark schemes and examiner comments. Core Pure and all eight options. Free, with an online Further Maths tutor." context="home" leadLine="Further Maths tutors are hard to find. Tell us the year, the options and the target grade and we'll set up a trial lesson.">
   <h1>Edexcel Further Maths, one topic at a time</h1>
   <p>{allQuestions.length.toLocaleString()} question parts from all {allPapers.length} Edexcel Further Maths papers since 2018, Core Pure and all eight options, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
-  <p class="muted">Pearson Edexcel A-level Further Mathematics 9FM0 and AS 8FM0 (UK). Not the International A-level (IAL).</p>
-
-  <div class="progress-box" id="progress" hidden>
-    <strong>Your progress</strong>
-    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
-    <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
-  </div>
-
   <nav class="tool-strip" aria-label="Key tools">
     <a href="/practice/"><Icon name="target" />Practice</a>
     <a href="/mock/"><Icon name="timer" />Mini-mock</a>
@@ -26,6 +18,13 @@ const icons = Object.fromEntries([...new Set(topics.map((t) => t.k))].map((k) =>
     <a href="/formula-booklet/"><Icon name="sigma" />Formula booklet</a>
     <a href="/specification/"><Icon name="checklist" />Spec checklist</a>
   </nav>
+  <p class="muted">Pearson Edexcel A-level Further Mathematics 9FM0 and AS 8FM0 (UK). Not the International A-level (IAL).</p>
+
+  <div class="progress-box" id="progress" hidden>
+    <strong>Your progress</strong>
+    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
+    <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
+  </div>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. hyperbolic functions" autocomplete="off" />
