@@ -1,10 +1,12 @@
 ---
+import { groupIcon, iconSvg } from '../lib/icons.js';
 import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers } from '../lib/data';
 import Icon from '../components/Icon.astro';
 const featured = ['complex-numbers','proof-by-induction','matrices','hyperbolic-functions','polar-coordinates','second-order-differential-equations','maclaurin-series','volumes-of-revolution','vectors-lines-and-planes','conic-sections','chi-squared-tests','momentum-and-impulse','critical-path-analysis','game-theory'];
 const top = featured.map((s) => allTopics.find((t) => t.slug === s)).filter(Boolean);
-const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.strand, parts: t.parts }));
+const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.strand, parts: t.parts, k: groupIcon(t.strand) }));
+const icons = Object.fromEntries([...new Set(topics.map((t) => t.k))].map((k) => [k, iconSvg(k)]));
 ---
 <Base title="Edexcel A-level Further Maths: past-paper questions by topic, mark schemes and tutors" description="Every Edexcel AS and A-level Further Maths (9FM0, 8FM0) past-paper question since 2018, by topic, with mark schemes and examiner comments. Core Pure and all eight options. Free, with an online Further Maths tutor." context="home" leadLine="Further Maths tutors are hard to find. Tell us the year, the options and the target grade and we'll set up a trial lesson.">
   <h1>Edexcel Further Maths, one topic at a time</h1>
@@ -25,16 +27,16 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.str
     <a href="/specification/"><Icon name="checklist" />Spec checklist</a>
   </nav>
 
-  <label for="topic-search" class="muted">Find a topic</label>
+  <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. hyperbolic functions" autocomplete="off" />
 
-  <h2 class="strand-head">Most searched topics</h2>
+  <h2 class="strand-head h-ico"><Icon name="star" />Most searched topics</h2>
   <ul class="topic-list" id="topic-list">
-    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand">{t.parts} parts</span></a></li>)}
+    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span class="t-ico"><Icon name={groupIcon(t.strand)} />{t.name}</span><span class="strand">{t.parts} parts</span></a></li>)}
   </ul>
   <p><a href="/questions/">All {allTopics.length} topics</a></p>
 
-  <h2>Everything on the site</h2>
+  <h2 class="h-ico"><Icon name="layers" />Everything on the site</h2>
   <div class="tiles">
     <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every paper with a question-by-question table</span></a>
     <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time; mark yourself</span></a>
@@ -49,7 +51,7 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.str
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Tutors</strong><span>Emma: A-level Maths and Further Maths specialist, online</span></a>
   </div>
 
-  <script define:vars={{ topics }}>
+  <script define:vars={{ topics, icons }}>
     try {
       const ticks = JSON.parse(localStorage.getItem('fmalt-spec') || '{}'), scores = JSON.parse(localStorage.getItem('fmalt-scores') || '{}');
       const nTicks = Object.values(ticks).filter(Boolean).length, rows = Object.entries(scores);
@@ -70,7 +72,7 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.str
       if (!q) { list.innerHTML = initial; return; }
       const items = topics.filter((t) => t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')));
       list.innerHTML = items.length
-        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span>${t.name}</span><span class="strand">${t.parts} parts</span></a></li>`).join('')
+        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span class="t-ico">${icons[t.k] || ''}${t.name}</span><span class="strand">${t.parts} parts</span></a></li>`).join('')
         : '<li class="muted">No topic matches that. Try a shorter word, or <a href="/questions/">browse all topics</a>.</li>';
     });
   </script>

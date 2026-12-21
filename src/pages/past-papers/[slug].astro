@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { allPapers, byId, topicByslug, PEARSON_MATERIALS } from '../../lib/data';
@@ -13,7 +14,7 @@ const title = `${paper.series} ${paper.qual === 'AS' ? 'AS ' : ''}Further Maths 
   <h1>{paper.series}: {paper.qual === 'AS' ? 'AS ' : 'A level '}{paper.name.replace(/^AS /, '')}</h1>
   <p class="muted">{paper.total} marks · {qs.length} question parts · <a href={PEARSON_MATERIALS} rel="noopener">Question paper, mark scheme and examiner's report on Pearson's site</a></p>
 
-  <h2>Question by question</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Question by question</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Difficulty</th></tr></thead>
     <tbody>{qs.map((q) => <tr>
@@ -24,7 +25,7 @@ const title = `${paper.series} ${paper.qual === 'AS' ? 'AS ' : ''}Further Maths 
     </tr>)}</tbody>
   </table></div>
 
-  <h2>The questions</h2>
+  <h2 class="h-ico"><Icon name="pen" />The questions</h2>
   <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.question}</a>)}</div>
   {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
 </Base>

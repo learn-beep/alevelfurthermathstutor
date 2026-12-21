@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import Heatmap from '../../components/Heatmap.astro';
 import weighting from '../../data/weighting.json';
@@ -16,7 +17,7 @@ const short = (s) => s.replace('June ', 'Jun ').replace('October ', 'Oct ').repl
   {STRANDS.map((strand) => {
     const rows = spec.filter((s) => s.strand === strand).map((s) => [s.code, `${s.code.replace(/^(FP|FS|FM|D)\d\./, '')} ${s.title}`]);
     return <>
-      <h2 id={strand.toLowerCase().replace(/ /g, '-')}>{strand}</h2>
+      <h2 id={strand.toLowerCase().replace(/ /g, '-')} class="h-ico"><Icon name="chart" />{strand}</h2>
       <Heatmap areas={rows} series={series} value={marks(strand)} title={`Marks by section, ${strand}`} short={short} />
     </>;
   })}

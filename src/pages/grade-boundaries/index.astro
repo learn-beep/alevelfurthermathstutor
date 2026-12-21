@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import b from '../../data/boundaries.json';
 const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
@@ -11,7 +12,7 @@ const routes = latest.alevel.map((r) => r.route);
   <h1>Grade boundaries and grade calculator</h1>
   <p>Edexcel sets a separate set of Further Maths boundaries for each combination of option papers. The A level is out of 300 raw marks (Core Pure 1 and 2 plus two options, 75 marks each); AS is out of 160 (Core Pure 80 plus two options of 40). Boundaries move every year with the difficulty of the papers, so use the last few series as a range, not a target.</p>
 
-  <h2>Grade calculator (A level)</h2>
+  <h2 class="h-ico"><Icon name="calculator" />Grade calculator (A level)</h2>
   <div class="calc" id="calc">
     <label>Your options <select id="route">{routes.map((r) => <option value={r}>{opts(r)}</option>)}</select></label>
     <label>Paper 1 (Core Pure 1) mark <input type="number" min="0" max="75" id="p1" inputmode="numeric" /></label>
@@ -24,7 +25,7 @@ const routes = latest.alevel.map((r) => r.route);
   </div>
 
   {b.series.map((s) => <>
-    <h2>{s.series}: A level (9FM0), out of 300</h2>
+    <h2 class="h-ico"><Icon name="chart" />{s.series}: A level (9FM0), out of 300</h2>
     <div class="table-wrap"><table>
       <thead><tr><th>Options</th>{grades.map((g) => <th>{g}</th>)}</tr></thead>
       <tbody>{s.alevel.map((r) => <tr><td>{opts(r.route)}</td>{grades.map((g) => <td>{r[g]}</td>)}</tr>)}</tbody>

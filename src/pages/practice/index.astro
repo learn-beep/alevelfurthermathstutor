@@ -11,16 +11,16 @@ const strands = STRANDS;
 
   <Hint id="scores" text="Scores are saved in this browser only, no account needed. Clear them any time from the round summary." />
   <div class="panel" id="setup">
-    <h3>Topics</h3>
+    <h3 class="h-ico"><Icon name="book" />Topics</h3>
     <div class="chips">{strands.map((s) => <button class="chip" type="button" data-all={s}>All {s}</button>)}<button class="chip" type="button" data-all="">Clear</button></div>
     {strands.map((s) => <><p class="muted small-text" style="margin:.6rem 0 .2rem">{s}</p><div class="chips" data-strand={s}>{allTopics.filter((t) => t.strand === s).map((t) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0].split(',')[0]} <span class="muted">({t.parts})</span></button>)}</div></>)}
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Both</button><button class="chip" type="button" data-v="AS">AS only</button><button class="chip" type="button" data-v="A level">A level only</button></div>
-    <h3>Difficulty</h3>
+    <h3 class="h-ico"><Icon name="trending" />Difficulty</h3>
     <div class="chips" data-group="diff"><button class="chip" type="button" data-v="" aria-pressed="true">Any</button><button class="chip" type="button" data-v="rated">Rated only</button><button class="chip" type="button" data-v="Hard">Hard</button><button class="chip" type="button" data-v="Easy">Easy</button></div>
-    <h3>How many</h3>
+    <h3 class="h-ico"><Icon name="hash" />How many</h3>
     <div class="chips" data-group="n"><button class="chip" type="button" data-v="5" aria-pressed="true">5</button><button class="chip" type="button" data-v="10">10</button><button class="chip" type="button" data-v="20">20</button></div>
-    <h3>Timer</h3>
+    <h3 class="h-ico"><Icon name="timer" />Timer</h3>
     <div class="chips" data-group="timer"><button class="chip" type="button" data-v="0" aria-pressed="true">None</button><button class="chip" type="button" data-v="1">Exam pace (1.2 min per mark)</button></div>
     <div><button class="btn btn-accent" type="button" id="start">Start</button> <span class="muted" id="count"></span></div>
   </div>
@@ -31,7 +31,7 @@ const strands = STRANDS;
   </div>
 
   <div id="done" hidden>
-    <h2>Your round</h2>
+    <h2 class="h-ico"><Icon name="target" />Your round</h2>
     <div class="summary" id="summary"></div>
     <div class="btn-row"><button class="btn btn-accent" type="button" id="again">Another round</button><a class="btn" href="/specification/">See the checklist</a><button class="btn" type="button" id="clear">Clear all my scores</button></div>
   </div>

@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import b from '../../data/boundaries.json';
 import { allTopics, STRANDS, strandBadge, STRAND_PAPERS } from '../../lib/data';
@@ -18,14 +19,14 @@ const options = STRANDS.slice(1);
     <li><strong>Decision 1 and 2</strong>: algorithms, graphs and networks, critical path analysis, linear programming, transportation, allocation, flows and game theory.</li>
   </ul>
 
-  <h2>A level (9FM0): the ten allowed combinations</h2>
+  <h2 class="h-ico"><Icon name="layers" />A level (9FM0): the ten allowed combinations</h2>
   <p>Papers 1 and 2 (Core Pure) plus two of the following pairs. Each paper is 75 marks and 1 hour 30 minutes. A "2" option (Paper 4) can only be taken with its own "1" option.</p>
   <div class="table-wrap"><table>
     <thead><tr><th>First option</th><th>Second option</th></tr></thead>
     <tbody>{alRoutes.map(([a, c]) => <tr><td>{a} {NAMES[a]}</td><td>{c} {NAMES[c]}</td></tr>)}</tbody>
   </table></div>
 
-  <h2>AS (8FM0): the ten allowed combinations</h2>
+  <h2 class="h-ico"><Icon name="layers" />AS (8FM0): the ten allowed combinations</h2>
   <p>Paper 1 (Core Pure, 80 marks) plus Paper 2: two options of 40 marks each, sat together in 1 hour 40 minutes.</p>
   <div class="table-wrap"><table>
     <thead><tr><th>First option</th><th>Second option</th></tr></thead>
@@ -33,7 +34,7 @@ const options = STRANDS.slice(1);
   </table></div>
   <p class="muted">Combinations taken from Pearson's {latest.series} grade boundaries, which list each one. <a href="/grade-boundaries/">Boundaries for each combination</a>.</p>
 
-  <h2>What each option covers</h2>
+  <h2 class="h-ico"><Icon name="layers" />What each option covers</h2>
   {options.map((s) => <>
     <h3 id={s.toLowerCase().replace(/ /g, '-')}>{s} <span class={`badge badge-${strandBadge(s)}`}>{STRAND_PAPERS[s].split(';')[0].replace('A level ', '')}</span></h3>
     <ul class="topic-list">{allTopics.filter((t) => t.strand === s).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand">{t.parts} parts</span></a></li>)}</ul>

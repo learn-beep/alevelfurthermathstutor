@@ -6,9 +6,9 @@ import Icon from '../../components/Icon.astro';
   <h1>Mini-mock builder</h1>
   <p>Assembles a paper from real Edexcel Further Maths questions, mixing topics the way the exam does, at exam pace (1.2 minutes a mark: a 75-mark A-level paper is 90 minutes). Play it on screen with the timer, or print it with the mark schemes on the following pages.</p>
   <div class="panel" id="setup">
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="area"><button class="chip" type="button" data-v="CP" aria-pressed="true">Core Pure</button><button class="chip" type="button" data-v="FP1">Further Pure 1</button><button class="chip" type="button" data-v="FP2">Further Pure 2</button><button class="chip" type="button" data-v="FS1">Further Statistics 1</button><button class="chip" type="button" data-v="FS2">Further Statistics 2</button><button class="chip" type="button" data-v="FM1">Further Mechanics 1</button><button class="chip" type="button" data-v="FM2">Further Mechanics 2</button><button class="chip" type="button" data-v="D1">Decision 1</button><button class="chip" type="button" data-v="D2">Decision 2</button></div>
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="A level" aria-pressed="true">A level (AS and A-level questions)</button><button class="chip" type="button" data-v="AS">AS (AS questions only)</button></div>
     <h3>Marks</h3>
     <div class="chips" data-group="marks"><button class="chip" type="button" data-v="25" aria-pressed="true">25 (30 min)</button><button class="chip" type="button" data-v="40">40 (48 min, AS option length)</button><button class="chip" type="button" data-v="75">75 (90 min, A-level paper length)</button></div>

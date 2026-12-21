@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import exams from '../../data/exams.json';
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -8,13 +9,13 @@ const year = exams.series.split(' ')[1];
   <h1>Exam dates: {exams.series}</h1>
   <p class="muted">Days until A-level Paper 1 (Core Pure 1)</p>
   <p class="countdown" id="countdown" data-date={exams.alevel[0].date}>—</p>
-  <h2>A level (9FM0)</h2>
+  <h2 class="h-ico"><Icon name="calendar" />A level (9FM0)</h2>
   <p>You sit Papers 1 and 2 plus the two option papers you are entered for. All four Paper 4 options are on the same afternoon (Monday 21 June); no allowed combination includes two of them, so nobody sits two papers that day. Check your entry with your school.</p>
   <div class="table-wrap"><table>
     <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
     <tbody>{exams.alevel.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code}</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}</td></tr>)}</tbody>
   </table></div>
-  <h2>AS (8FM0)</h2>
+  <h2 class="h-ico"><Icon name="calendar" />AS (8FM0)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
     <tbody>{exams.as.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code}</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}</td></tr>)}</tbody>

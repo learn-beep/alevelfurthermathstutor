@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { PEARSON_MATERIALS } from '../../lib/data';
 const given = [
@@ -22,13 +23,13 @@ const learn = [
   <p><a class="btn btn-accent" href={PEARSON_MATERIALS} rel="noopener">Open the official booklet on Pearson's site</a></p>
   <p class="muted">Taken from the current booklet (Issue 1). Some items, such as de Moivre's theorem and the conics table, appear only in the A-level section; AS students should check the AS section. Being checked by our tutor.</p>
 
-  <h2>Given in the booklet</h2>
+  <h2 class="h-ico"><Icon name="sigma" />Given in the booklet</h2>
   {given.map(([strand, items]) => (<><h3>{strand}</h3><ul>{items.map((i) => <li set:html={i} />)}</ul></>))}
 
-  <h2>Not in the booklet: learn these</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Not in the booklet: learn these</h2>
   {learn.map(([strand, items]) => (<><h3>{strand}</h3><ul>{items.map((i) => <li set:html={i} />)}</ul></>))}
 
-  <h2>Test yourself</h2>
+  <h2 class="h-ico"><Icon name="sigma" />Test yourself</h2>
   <p>Tap a formula to see whether it's given or must be learned. Work through the deck until you get them all.</p>
   <div id="trainer" class="calc">
     <p id="t-q" style="font-size:1.15rem;margin:0"></p>

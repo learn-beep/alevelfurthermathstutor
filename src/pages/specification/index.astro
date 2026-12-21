@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import Hint from '../../components/Hint.astro';
 import spec from '../../data/spec.json';
@@ -14,7 +15,7 @@ const total = spec.reduce((n, s) => n + s.statements.length, 0);
   <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
   {areas.map((area) => (
     <>
-      <h2 class="strand-head" id={area.toLowerCase().replace(/ /g, '-')}>{area}</h2>
+      <h2 class="strand-head h-ico" id={area.toLowerCase().replace(/ /g, '-')}><Icon name="checklist" />{area}</h2>
       {spec.filter((s) => s.strand === area).map((s) => (
         <section>
           <h3>{s.code} {s.title}</h3>
