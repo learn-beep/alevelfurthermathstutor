@@ -1,0 +1,116 @@
+# A-level Further Maths Tutor (alevelfurthermathstutor.com)
+
+> Free A-level Further Maths revision for Pearson Edexcel (9FM0, AS 8FM0): every past-paper question since 2018 sorted by topic, for Core Pure and all eight options, with mark schemes and examiners' comments, past papers, practice, mock papers and a specification checklist. The site also offers online one-to-one Further Maths tutoring.
+
+Past-paper questions, mark schemes and examiner reports are the copyright of the exam boards and are shown free for study. The site is run by aleveltutors.online Limited (Winchester, England). All tutoring is online.
+
+## Exam board home pages
+
+- [Edexcel Further Maths](https://www.alevelfurthermathstutor.com/): site home page
+
+## Tutoring
+
+- [Edexcel A-level Further Maths tutor: Emma, online](https://www.alevelfurthermathstutor.com/tutors/): online one-to-one lessons with Emma; £110 an hour
+
+## Edexcel Further Maths
+
+- [Questions by topic](https://www.alevelfurthermathstutor.com/questions/): Every Edexcel AS and A-level Further Maths past-paper question since 2018, sorted into topics for Core Pure and all eight options, with mark schemes and examiner comments.
+- [Edexcel Further Maths past papers](https://www.alevelfurthermathstutor.com/past-papers/): Every Edexcel A-level and AS Further Maths past paper since 2018: Core Pure 1 and 2 and all eight options, each with a question-by-question table of topics and marks, mark schemes and examiner comments.
+- [Practice](https://www.alevelfurthermathstutor.com/practice/): Pick topics, difficulty and a time limit, work through real Edexcel Further Maths past-paper questions one at a time, then mark yourself against the mark scheme. Scores by topic are saved in your browser.
+- [Mini-mock builder](https://www.alevelfurthermathstutor.com/mock/): Build a timed Edexcel Further Maths mock from real past-paper questions: Core Pure or any of the eight options, AS or A level, 25 to 75 marks, played on screen or printed with the mark schemes.
+- [Specification checklist](https://www.alevelfurthermathstutor.com/specification/): All 188 content statements of the Edexcel A-level Further Maths specification, Core Pure and all eight options, as a tickable checklist with AS and A-level-only marked and links to the past-paper questions for each.
+- [What comes up, paper by paper](https://www.alevelfurthermathstutor.com/analysis/): Marks by specification section in every Edexcel A-level Further Maths series since 2019, for Core Pure and each of the eight options, counted from the mark schemes.
+- [Exam dates: Summer 2027](https://www.alevelfurthermathstutor.com/exam-dates/): Every Edexcel A-level and AS Further Maths paper date for Summer 2027, Core Pure and all eight options, from Pearson's final timetable, with a countdown to Core Pure 1.
+- [Edexcel A-level Further Maths formula booklet](https://www.alevelfurthermathstutor.com/formula-booklet/): What Pearson's formulae booklet gives you for Edexcel A-level and AS Further Maths (9FM0, 8FM0), section by section, and what you have to learn yourself.
+- [Grade boundaries and grade calculator](https://www.alevelfurthermathstutor.com/grade-boundaries/): Edexcel A-level and AS Further Maths grade boundaries for every combination of options, June 2024 to June 2026 and October 2020, with a calculator that turns your four paper marks into a grade.
+- [The hardest Edexcel A-level Further Maths questions](https://www.alevelfurthermathstutor.com/hardest-questions/): Free Edexcel A-level and AS Further Maths past-paper questions by topic, with mark schemes, examiner comments and practice, and an online Further Maths tutor.
+- [Edexcel Further Maths options](https://www.alevelfurthermathstutor.com/options/): How the Edexcel Further Maths options work: the ten allowed combinations for A level and AS, what Further Pure, Further Statistics, Further Mechanics and Decision each cover, and every past-paper question for each option.
+- [Revision planner](https://www.alevelfurthermathstutor.com/planner/): Build a week-by-week revision plan to Edexcel Further Maths Core Pure 1 (Paper 1) from the topics you still need to work on, weakest first and revisited, with links to the questions and practice for each; printable.
+- [Every paper, question by question](https://www.alevelfurthermathstutor.com/timeline/): Each Edexcel Further Maths paper as a strip: every question coloured by spec section and sized by marks, so you can see which topics carry the marks and how often each comes up.
+- [Question of the day](https://www.alevelfurthermathstutor.com/today/): One real Edexcel A-level Further Maths past-paper question every day, with the mark scheme and the examiner's comment. Same question for everyone, changes at midnight.
+- [What came up: June 2025](https://www.alevelfurthermathstutor.com/what-came-up/): Question-by-question summary of the June 2025 Edexcel Further Maths papers: topics, marks and difficulty.
+
+## About
+
+- [About this site](https://www.alevelfurthermathstutor.com/about/)
+- [Sitemap](https://www.alevelfurthermathstutor.com/sitemap-index.xml)
+
+## Optional
+
+Every topic page: the past-paper questions on that topic with mark schemes and examiners' comments.
+
+- [Edexcel Further Maths: Algorithms, sorting, bin packing and graph theory](https://www.alevelfurthermathstutor.com/questions/algorithms-and-graph-theory/)
+- [Edexcel Further Maths: Allocation (assignment) problems and the Hungarian algorithm](https://www.alevelfurthermathstutor.com/questions/allocation-problems/)
+- [Edexcel Further Maths: Central limit theorem](https://www.alevelfurthermathstutor.com/questions/central-limit-theorem/)
+- [Edexcel Further Maths: Centres of mass of plane figures](https://www.alevelfurthermathstutor.com/questions/centres-of-mass-plane-figures/)
+- [Edexcel Further Maths: Variance tests: chi-squared and F-distribution](https://www.alevelfurthermathstutor.com/questions/chi-squared-and-f-tests/)
+- [Edexcel Further Maths: Chi-squared tests: goodness of fit and contingency tables](https://www.alevelfurthermathstutor.com/questions/chi-squared-tests/)
+- [Edexcel Further Maths: Motion in a circle: horizontal and vertical](https://www.alevelfurthermathstutor.com/questions/circular-motion/)
+- [Edexcel Further Maths: Elastic collisions in one dimension](https://www.alevelfurthermathstutor.com/questions/collisions-in-one-dimension/)
+- [Edexcel Further Maths: Combinations of random variables](https://www.alevelfurthermathstutor.com/questions/combinations-of-random-variables/)
+- [Edexcel Further Maths: Combinatorics: counting, permutations and combinations](https://www.alevelfurthermathstutor.com/questions/combinatorics/)
+- [Edexcel Further Maths: Complex numbers: arithmetic, conjugates, roots of polynomials and Argand diagrams](https://www.alevelfurthermathstutor.com/questions/complex-numbers/)
+- [Edexcel Further Maths: Further complex numbers: regions and transformations of the plane](https://www.alevelfurthermathstutor.com/questions/complex-transformations/)
+- [Edexcel Further Maths: Conic sections: parabola, ellipse and hyperbola](https://www.alevelfurthermathstutor.com/questions/conic-sections/)
+- [Edexcel Further Maths: Continuous random variables and the uniform distribution](https://www.alevelfurthermathstutor.com/questions/continuous-random-variables/)
+- [Edexcel Further Maths: Correlation: PMCC, Spearman's rank and tests](https://www.alevelfurthermathstutor.com/questions/correlation-fs2/)
+- [Edexcel Further Maths: Coupled first-order differential equations](https://www.alevelfurthermathstutor.com/questions/coupled-differential-equations/)
+- [Edexcel Further Maths: Critical path analysis](https://www.alevelfurthermathstutor.com/questions/critical-path-analysis/)
+- [Edexcel Further Maths: De Moivre's theorem and exponential form](https://www.alevelfurthermathstutor.com/questions/de-moivres-theorem/)
+- [Edexcel Further Maths: Decision analysis: decision trees and expected values](https://www.alevelfurthermathstutor.com/questions/decision-analysis/)
+- [Edexcel Further Maths: Discrete random variables: mean and variance](https://www.alevelfurthermathstutor.com/questions/discrete-random-variables/)
+- [Edexcel Further Maths: Dynamic programming](https://www.alevelfurthermathstutor.com/questions/dynamic-programming/)
+- [Edexcel Further Maths: Eigenvalues, eigenvectors, diagonalisation and Cayley-Hamilton](https://www.alevelfurthermathstutor.com/questions/eigenvalues-and-eigenvectors/)
+- [Edexcel Further Maths: Elastic strings and springs, Hooke's law and elastic energy](https://www.alevelfurthermathstutor.com/questions/elastic-strings-and-springs/)
+- [Edexcel Further Maths: Estimators, confidence intervals and tests using the normal distribution](https://www.alevelfurthermathstutor.com/questions/estimation-and-confidence-intervals/)
+- [Edexcel Further Maths: First-order differential equations: integrating factors and modelling](https://www.alevelfurthermathstutor.com/questions/first-order-differential-equations/)
+- [Edexcel Further Maths: Flows in networks](https://www.alevelfurthermathstutor.com/questions/flows-in-networks/)
+- [Edexcel Further Maths: Centres of mass of rigid bodies, equilibrium, toppling and sliding](https://www.alevelfurthermathstutor.com/questions/further-centres-of-mass/)
+- [Edexcel Further Maths: Further differential equations: Taylor series solutions and substitutions](https://www.alevelfurthermathstutor.com/questions/further-differential-equations/)
+- [Edexcel Further Maths: Further dynamics: variable forces and simple harmonic motion](https://www.alevelfurthermathstutor.com/questions/further-dynamics-and-shm/)
+- [Edexcel Further Maths: Inequalities](https://www.alevelfurthermathstutor.com/questions/further-inequalities/)
+- [Edexcel Further Maths: Further kinematics: acceleration as a function of time, displacement or velocity](https://www.alevelfurthermathstutor.com/questions/further-kinematics/)
+- [Edexcel Further Maths: Game theory](https://www.alevelfurthermathstutor.com/questions/game-theory/)
+- [Edexcel Further Maths: Geometric and negative binomial distributions](https://www.alevelfurthermathstutor.com/questions/geometric-and-negative-binomial/)
+- [Edexcel Further Maths: Groups: axioms, Cayley tables, subgroups, Lagrange and isomorphism](https://www.alevelfurthermathstutor.com/questions/groups/)
+- [Edexcel Further Maths: Hyperbolic functions](https://www.alevelfurthermathstutor.com/questions/hyperbolic-functions/)
+- [Edexcel Further Maths: Hypothesis tests: Poisson, binomial and geometric](https://www.alevelfurthermathstutor.com/questions/hypothesis-tests-fs1/)
+- [Edexcel Further Maths: Improper integrals and the mean value of a function](https://www.alevelfurthermathstutor.com/questions/improper-integrals-and-mean-value/)
+- [Edexcel Further Maths: Calculus with inverse trigonometric functions](https://www.alevelfurthermathstutor.com/questions/inverse-trig-calculus/)
+- [Edexcel Further Maths: Linear programming: formulation, graphs and the Simplex algorithm](https://www.alevelfurthermathstutor.com/questions/linear-programming/)
+- [Edexcel Further Maths: Linear regression and residuals](https://www.alevelfurthermathstutor.com/questions/linear-regression/)
+- [Edexcel Further Maths: Linear transformations and invariant points and lines](https://www.alevelfurthermathstutor.com/questions/linear-transformations/)
+- [Edexcel Further Maths: Loci in the Argand diagram](https://www.alevelfurthermathstutor.com/questions/loci-in-the-argand-diagram/)
+- [Edexcel Further Maths: Maclaurin series](https://www.alevelfurthermathstutor.com/questions/maclaurin-series/)
+- [Edexcel Further Maths: Matrices: multiplication, determinants and inverses](https://www.alevelfurthermathstutor.com/questions/matrices/)
+- [Edexcel Further Maths: Minimum spanning trees (Prim, Kruskal) and shortest paths (Dijkstra, Floyd)](https://www.alevelfurthermathstutor.com/questions/minimum-spanning-trees-and-shortest-paths/)
+- [Edexcel Further Maths: Modulus-argument form](https://www.alevelfurthermathstutor.com/questions/modulus-argument-form/)
+- [Edexcel Further Maths: Momentum and impulse](https://www.alevelfurthermathstutor.com/questions/momentum-and-impulse/)
+- [Edexcel Further Maths: Number theory: Euclid, Bezout, modular arithmetic and Fermat](https://www.alevelfurthermathstutor.com/questions/number-theory/)
+- [Edexcel Further Maths: Numerical methods: differential equations and Simpson's rule](https://www.alevelfurthermathstutor.com/questions/numerical-methods-fp1/)
+- [Edexcel Further Maths: Elastic collisions in two dimensions (oblique impact)](https://www.alevelfurthermathstutor.com/questions/oblique-collisions/)
+- [Edexcel Further Maths: Integration with partial fractions](https://www.alevelfurthermathstutor.com/questions/partial-fractions-integration/)
+- [Edexcel Further Maths: Poisson and binomial distributions](https://www.alevelfurthermathstutor.com/questions/poisson-distribution/)
+- [Edexcel Further Maths: Polar coordinates: curves and areas](https://www.alevelfurthermathstutor.com/questions/polar-coordinates/)
+- [Edexcel Further Maths: Probability generating functions](https://www.alevelfurthermathstutor.com/questions/probability-generating-functions/)
+- [Edexcel Further Maths: Proof by induction](https://www.alevelfurthermathstutor.com/questions/proof-by-induction/)
+- [Edexcel Further Maths: Recurrence relations (Decision 2)](https://www.alevelfurthermathstutor.com/questions/recurrence-relations-d2/)
+- [Edexcel Further Maths: Recurrence relations and proof of closed forms](https://www.alevelfurthermathstutor.com/questions/recurrence-relations-fp2/)
+- [Edexcel Further Maths: Reduction formulae, arc length and surface area](https://www.alevelfurthermathstutor.com/questions/reduction-formulae-arc-length/)
+- [Edexcel Further Maths: Roots of polynomials](https://www.alevelfurthermathstutor.com/questions/roots-of-polynomials/)
+- [Edexcel Further Maths: nth roots and roots of unity](https://www.alevelfurthermathstutor.com/questions/roots-of-unity/)
+- [Edexcel Further Maths: Route inspection and the travelling salesman problem](https://www.alevelfurthermathstutor.com/questions/route-inspection-and-travelling-salesman/)
+- [Edexcel Further Maths: Second-order differential equations](https://www.alevelfurthermathstutor.com/questions/second-order-differential-equations/)
+- [Edexcel Further Maths: Series: standard sums and the method of differences](https://www.alevelfurthermathstutor.com/questions/series-and-method-of-differences/)
+- [Edexcel Further Maths: Simple harmonic motion and damped oscillations](https://www.alevelfurthermathstutor.com/questions/simple-harmonic-motion-and-damping/)
+- [Edexcel Further Maths: The t-formulae](https://www.alevelfurthermathstutor.com/questions/t-formulae/)
+- [Edexcel Further Maths: The t-distribution: t-tests and paired t-tests](https://www.alevelfurthermathstutor.com/questions/t-tests/)
+- [Edexcel Further Maths: Taylor series, limits, Leibnitz's theorem, L'Hospital's rule and the Weierstrass substitution](https://www.alevelfurthermathstutor.com/questions/taylor-series-leibnitz-lhospital/)
+- [Edexcel Further Maths: Three linear equations: solutions and planes](https://www.alevelfurthermathstutor.com/questions/three-equations-three-unknowns/)
+- [Edexcel Further Maths: Transportation problems](https://www.alevelfurthermathstutor.com/questions/transportation-problems/)
+- [Edexcel Further Maths: Quality of tests: Type I and Type II errors, size and power](https://www.alevelfurthermathstutor.com/questions/type-i-and-type-ii-errors/)
+- [Edexcel Further Maths: Vector product and scalar triple product](https://www.alevelfurthermathstutor.com/questions/vector-product/)
+- [Edexcel Further Maths: Vectors: intersections, angles and shortest distances](https://www.alevelfurthermathstutor.com/questions/vectors-intersections-and-distances/)
+- [Edexcel Further Maths: Vectors: equations of lines and planes, scalar product](https://www.alevelfurthermathstutor.com/questions/vectors-lines-and-planes/)
+- [Edexcel Further Maths: Volumes of revolution](https://www.alevelfurthermathstutor.com/questions/volumes-of-revolution/)
+- [Edexcel Further Maths: Work, energy and power](https://www.alevelfurthermathstutor.com/questions/work-energy-and-power/)
