@@ -24,7 +24,7 @@ const short = topic.name.split(':')[0];
     <dl>
       <dt>Papers</dt><dd>{STRAND_PAPERS[topic.strand]}</dd>
       <dt>Level</dt><dd>{topic.asOrA}</dd>
-      <dt>Spec</dt><dd>{topic.statements.map((id, i) => <>{i ? ', ' : ''}<a href={`/spec/${id}/`}>{id}</a></>)}</dd>
+      <dt>Spec</dt><dd>{topic.statements.map((id, i) => <>{i ? ', ' : ''}<a href={`/spec/${id.toLowerCase()}/`}>{id}</a></>)}</dd>
       {booklet && <><dt>Booklet</dt><dd>{booklet}</dd></>}
       <dt>Since 2018</dt><dd>{qs.length} question parts, {topic.marks} marks{rated ? `, ${rated} with a difficulty rating from the examiner's report` : ''}</dd>
     </dl>

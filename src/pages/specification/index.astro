@@ -25,7 +25,7 @@ const total = spec.reduce((n, s) => n + s.statements.length, 0);
                 <label>
                   <input type="checkbox" data-spec={st.id} />
                   <span>
-                    <strong><a href={`/spec/${st.id}/`}>{st.id} {st.short}</a></strong>
+                    <strong><a href={`/spec/${st.id.toLowerCase()}/`}>{st.id} {st.short}</a></strong>
                     {st.level && <span class={`pill ${st.level === 'A level only' ? 'pill-hard' : st.level.startsWith('Partly') ? 'pill-medium' : 'pill-easy'}`}>{st.level === 'A level only' ? 'A level only' : st.level.startsWith('Partly') ? 'Partly A level only' : 'AS and A level'}</span>}
                     <br /><span class="muted small-text">{st.text}</span>
                     {st.aLevelPart && <><br /><span class="small-text">A-level-only part: {st.aLevelPart}</span></>}

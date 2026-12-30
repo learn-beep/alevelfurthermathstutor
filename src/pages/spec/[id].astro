@@ -4,7 +4,7 @@ import QuestionCard from '../../components/QuestionCard.astro';
 import spec from '../../data/spec.json';
 import { allQuestions, topicByslug } from '../../lib/data';
 export function getStaticPaths() {
-  return spec.flatMap((s) => s.statements.map((st) => ({ params: { id: st.id }, props: { st, section: s } })));
+  return spec.flatMap((s) => s.statements.map((st) => ({ params: { id: st.id.toLowerCase() }, props: { st, section: s } })));
 }
 const { st, section } = Astro.props;
 const qs = allQuestions.filter((q) => q.statements.includes(st.id)).sort((a, b) => b.year - a.year);
