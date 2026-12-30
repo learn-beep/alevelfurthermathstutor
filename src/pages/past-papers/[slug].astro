@@ -10,7 +10,7 @@ const { paper } = Astro.props;
 const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
 const title = `${paper.series} ${paper.qual === 'AS' ? 'AS ' : ''}Further Maths ${paper.paper.replace(/ \(.*/, '')} ${paper.strand} (${paper.spec}/${paper.code})`;
 ---
-<Base title={`Edexcel ${title}: questions, mark scheme and examiner's report by question`} description={`Every question in Edexcel ${title} with its topic, marks and difficulty, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want this paper marked and gone through with a Further Maths tutor? Message us.">
+<Base title={`Edexcel ${title}: questions, mark scheme and examiner's report`} description={`Every question in Edexcel ${title} with its topic, marks and difficulty, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want this paper marked and gone through with a Further Maths tutor? Message us.">
   <h1>{paper.series}: {paper.qual === 'AS' ? 'AS ' : 'A level '}{paper.name.replace(/^AS /, '')}</h1>
   <p class="muted">{paper.total} marks · {qs.length} question parts · <a href={PEARSON_MATERIALS} rel="noopener">Question paper, mark scheme and examiner's report on Pearson's site</a></p>
 

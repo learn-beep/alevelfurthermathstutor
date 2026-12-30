@@ -11,7 +11,7 @@ const qs = allQuestions.filter((q) => q.statements.includes(st.id)).sort((a, b) 
 const marks = qs.reduce((n, q) => n + q.marks, 0);
 const topics = [...new Set(qs.flatMap((q) => q.topics))];
 ---
-<Base title={`${st.id} ${st.short}: Edexcel A-level Further Maths questions on this spec statement`} description={`${qs.length} past-paper question parts assessing spec statement ${st.id} (${st.short}), with mark schemes and examiner comments.`} context={`spec:${st.id}`}>
+<Base title={`${st.id} ${st.short}: Edexcel A-level Further Maths questions`} description={`${qs.length} past-paper question parts assessing spec statement ${st.id} (${st.short}), with mark schemes and examiner comments.`} context={`spec:${st.id}`}>
   <h1>{st.id} {st.short}</h1>
   <div class="where">
     <dl>

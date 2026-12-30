@@ -1,7 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { waLink } from '../../lib/site';
-const personLd = { '@context': 'https://schema.org', '@type': 'Person', name: 'Emma', jobTitle: 'A-level Maths and Further Maths tutor', knowsAbout: ['A-level Further Mathematics', 'A-level Mathematics', 'Edexcel 9FM0', 'Edexcel 9MA0'] };
+const tutorUrl = 'https://www.alevelfurthermathstutor.com/tutors/';
+const orgLd = { '@type': 'Organization', name: 'aleveltutors.online Limited', url: 'https://www.aleveltutors.online/' };
+// Structured data from what this page shows: Emma, the service and the £110 an hour fee. No review markup.
+const personLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'Service', '@id': tutorUrl + '#service', name: 'Online one-to-one A-level Further Maths tutoring', serviceType: 'Private tutoring', url: tutorUrl, provider: orgLd, areaServed: { '@type': 'Country', name: 'United Kingdom' }, availableChannel: { '@type': 'ServiceChannel', serviceUrl: tutorUrl, availableLanguage: 'en-GB' }, offers: [{ '@type': 'Offer', price: '110', priceCurrency: 'GBP', description: '£110 an hour, one-to-one online lesson with Emma', url: tutorUrl }] },
+  { '@type': 'Person', '@id': tutorUrl + '#emma', name: 'Emma', jobTitle: 'A-level Maths and Further Maths tutor', knowsAbout: ['A-level Further Mathematics', 'A-level Mathematics', 'Edexcel 9FM0', 'Edexcel 9MA0'], worksFor: orgLd },
+] };
 ---
 <Base title="Edexcel A-level Further Maths tutor: Emma, online" description="Emma taught A-level Maths and Further Maths for many years at one of the UK's top sixth-form colleges. Online one-to-one Further Maths tutoring for any board, £110 an hour." context="tutors" leadLine="Tell us the year, the options and the target grade, and we'll set up a trial lesson with Emma.">
   <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
